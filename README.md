@@ -564,4 +564,4 @@ All media provided within **Chole Cholochitro** is sourced through legal, open-s
 # Chole-CholoChitro-
 “Linguistics student builds AI-powered media platform”
 This is a free movies and tv series streaming app by leveraging many servers.
-https://media-archive--ishraqsadman07.replit.app/
+https://clccitr-bhaanddaar--mahbubarowshan5.replit.app 
