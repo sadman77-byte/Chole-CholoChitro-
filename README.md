@@ -1,5 +1,9 @@
 # 🎬 Chole Cholochitro (Moving Pictures)
 
+Prototype :
+
+https://effortless-tiramisu-fe1706.netlify.app/
+
 ## 📌 About The Project
 **Chole Cholochitro** is a unique, massively aggregated legal streaming platform designed for true cinephiles and knowledge seekers. This application entirely bypasses mainstream trending content and focuses exclusively on classic, timeless, and alternative media. 
 
