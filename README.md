@@ -2,7 +2,7 @@
 
 Prototype :
 
-https://aesthetic-croissant-a3ca8a.netlify.app/
+https://jovial-bublanina-31ed7b.netlify.app/
 
 ## 📌 About The Project
 **Chole Cholochitro** is a unique, massively aggregated legal streaming platform designed for true cinephiles and knowledge seekers. This application entirely bypasses mainstream trending content and focuses exclusively on classic, timeless, and alternative media. 
